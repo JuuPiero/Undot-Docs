@@ -40,7 +40,7 @@ Project hoàn chỉnh: `samples/CoinRush` (Project Browser ▸ **Samples ▸ Coi
 **My Blueprint ▸ Variables +**: `Speed` (Float, mặc định 1200), `Acceleration` (25), `TrackHalfWidth` (380), `TargetY`,
 `bAlive` (Boolean, ✓). **Compile** trước khi nhập giá trị mặc định.
 
-**Event Tick** — xem chi tiết từng node trong [Blueprint cơ bản ▸ Ví dụ 1](blueprint-co-ban.md#ví-dụ-1--bp_ball-lăn-về-phía-trước-ngón-tay-lái-sang-trái--phải):
+**Event Tick** — xem chi tiết từng node trong [Blueprint cơ bản ▸ Ví dụ 1](blueprint-co-ban.md):
 ngón tay (Get Input Touch State) → vị trí ngang mong muốn (Map Range Clamped × TrackHalfWidth) → AddActorWorldOffset có
 **Sweep** (không xuyên tường) → mesh lăn (Add Local Rotation) → tăng tốc.
 

@@ -32,7 +32,7 @@ Undot không dùng mã nguồn, logo, mesh, icon hay starter asset của Epic. E
   <a href="#/guide/lam-game-dau-tien"><strong>Làm game đầu tiên</strong><span>Xây màn Arena Run hoàn chỉnh bằng data, Timeline và AI.</span></a>
   <a href="#/guide/lam-playable-ad"><strong>Làm Playable Ad</strong><span>Dựng Coin Rush và đóng gói quảng cáo chơi được.</span></a>
   <a href="#/ai/architecture"><strong>Kiến trúc</strong><span>Cấu trúc repo, contract file, toạ độ, render và package.</span></a>
-  <a href="#/ai/api/"><strong>API reference</strong><span>Danh mục public API được sinh từ TypeScript.</span></a>
+  <a href="#/ai/api"><strong>API reference</strong><span>Danh mục public API được sinh từ TypeScript.</span></a>
 </div>
 
 ## Ví dụ nhỏ
