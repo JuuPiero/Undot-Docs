@@ -1,0 +1,41 @@
+{
+  "sections": [
+    {
+      "title": "Bắt đầu",
+      "items": [
+        "",
+        "guide/bat-dau-nhanh",
+        "guide/lam-game-dau-tien",
+        "guide/blueprint-co-ban",
+        "guide/lam-playable-ad",
+        "guide/toi-uu-dien-thoai"
+      ]
+    },
+    {
+      "title": "Editor",
+      "items": [
+        "ai/viewport",
+        "ai/content-browser",
+        "ai/server-api",
+        "ai/testing"
+      ]
+    },
+    {
+      "title": "Gameplay",
+      "items": [
+        "ai/gameplay-framework",
+        "ai/physics",
+        "ai/networking",
+        "ai/animation",
+        "ai/render-backend"
+      ]
+    },
+    {
+      "title": "Kiến trúc",
+      "items": [
+        "ai/architecture",
+        "ai/api/"
+      ]
+    }
+  ]
+}
